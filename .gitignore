@@ -1,0 +1,29 @@
+# Python cache / environments
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+
+# Runtime working data
+Temp/*
+!Temp/.gitkeep
+GeneratedReports/*
+!GeneratedReports/.gitkeep
+ReportGenerator_Error.log
+
+# Build artefacts (builder is intentionally kept outside this repository)
+build/
+dist/
+*.spec
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local secrets / environment overrides
+.env
+.env.*

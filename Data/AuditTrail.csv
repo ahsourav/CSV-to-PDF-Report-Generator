@@ -1,0 +1,26 @@
+Timestamp,ActionType,ActionName,ActionDescription,OperatorName,SigA,SigB
+2026-07-20 08:00:00,CycleControl,StartCycle,Sterilization cycle started for BatchNo: BATCH_2026_001,Operator1,3730562425,3714935616
+2026-07-20 08:08:00,DoorAction,DoorLocked,Chamber door closed and locked for BatchNo: BATCH_2026_001,Operator1,2016319022,2065178647
+2026-07-20 08:28:00,ParameterCheck,RecipeVerified,Sterilization recipe verified for BatchNo: BATCH_2026_001,Operator1,941457876,992688109
+2026-07-20 08:45:00,AlarmAction,AlarmAcknowledged,Active alarm acknowledged for BatchNo: BATCH_2026_001,Operator1,3906861364,3958066957
+2026-07-20 09:10:00,CycleControl,CoolingConfirmed,Cooling phase confirmed for BatchNo: BATCH_2026_001,Operator1,1166209109,1186219628
+2026-07-21 09:15:00,CycleControl,StartCycle,Sterilization cycle started for BatchNo: BATCH_2026_002,Operator2,3686140894,3632315879
+2026-07-21 09:23:00,DoorAction,DoorLocked,Chamber door closed and locked for BatchNo: BATCH_2026_002,Operator2,2073212898,2024014299
+2026-07-21 09:43:00,ParameterCheck,RecipeVerified,Sterilization recipe verified for BatchNo: BATCH_2026_002,Operator2,986462961,972721352
+2026-07-21 10:00:00,AlarmAction,AlarmAcknowledged,Active alarm acknowledged for BatchNo: BATCH_2026_002,Operator2,150612379,197959586
+2026-07-21 10:25:00,CycleControl,CoolingConfirmed,Cooling phase confirmed for BatchNo: BATCH_2026_002,Operator2,81005791,132299494
+2026-07-22 10:30:00,CycleControl,StartCycle,Sterilization cycle started for BatchNo: BATCH_2026_003,Operator1,821811115,869097874
+2026-07-22 10:38:00,DoorAction,DoorLocked,Chamber door closed and locked for BatchNo: BATCH_2026_003,Operator1,3316093832,3331401137
+2026-07-22 10:58:00,ParameterCheck,RecipeVerified,Sterilization recipe verified for BatchNo: BATCH_2026_003,Operator1,180513945,167041696
+2026-07-22 11:15:00,AlarmAction,AlarmAcknowledged,Active alarm acknowledged for BatchNo: BATCH_2026_003,Operator1,3034148918,3085944335
+2026-07-22 11:40:00,CycleControl,CoolingConfirmed,Cooling phase confirmed for BatchNo: BATCH_2026_003,Operator1,2430940110,2480113143
+2026-07-23 07:45:00,CycleControl,StartCycle,Sterilization cycle started for BatchNo: BATCH_2026_004,Operator3,1982038337,1964324728
+2026-07-23 07:53:00,DoorAction,DoorLocked,Chamber door closed and locked for BatchNo: BATCH_2026_004,Operator3,392683276,340879669
+2026-07-23 08:13:00,ParameterCheck,RecipeVerified,Sterilization recipe verified for BatchNo: BATCH_2026_004,Operator3,127526391,78599118
+2026-07-23 08:30:00,AlarmAction,AlarmAcknowledged,Active alarm acknowledged for BatchNo: BATCH_2026_004,Operator3,1367221408,1380487833
+2026-07-23 08:55:00,CycleControl,CoolingConfirmed,Cooling phase confirmed for BatchNo: BATCH_2026_004,Operator3,231510126,251274839
+2026-07-24 13:00:00,CycleControl,StartCycle,Sterilization cycle started for BatchNo: BATCH_2026_005,ValidationUser,4007924206,3990005719
+2026-07-24 13:08:00,DoorAction,DoorLocked,Chamber door closed and locked for BatchNo: BATCH_2026_005,ValidationUser,3290735332,3339850973
+2026-07-24 13:28:00,ParameterCheck,RecipeVerified,Sterilization recipe verified for BatchNo: BATCH_2026_005,ValidationUser,4141909813,4124455180
+2026-07-24 13:45:00,AlarmAction,AlarmAcknowledged,Active alarm acknowledged for BatchNo: BATCH_2026_005,ValidationUser,2982928453,3002947196
+2026-07-24 14:10:00,CycleControl,CoolingConfirmed,Cooling phase confirmed for BatchNo: BATCH_2026_005,ValidationUser,2483300657,2536677128
